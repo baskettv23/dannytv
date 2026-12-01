@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DannyTV</string>
+    <string name="search_hint">Buscar título o actor…</string>
+</resources>

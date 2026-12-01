@@ -1,0 +1,4 @@
+-keep class com.dannytv.app.data.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-keep class androidx.media3.** { *; }
